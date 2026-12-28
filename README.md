@@ -165,7 +165,7 @@ cd %USERPROFILE%\projetos\Pythomic
 Se ainda não baixou o repositório, pode cloná-lo com Git:
 
 ```bat
-git clone https://github.com/Letra-Arcania/Pythomic.git
+git clone https://github.com/Lucas-8bit/Pythomic.git
 cd Pythomic
 ```
 
@@ -214,7 +214,7 @@ Primeiro, clone o repositório ou entre na pasta que contém `run.py` e
 `requirements.txt`:
 
 ```bash
-git clone https://github.com/Letra-Arcania/Pythomic.git
+git clone https://github.com/Lucas-8bit/Pythomic.git
 cd Pythomic
 ```
 
