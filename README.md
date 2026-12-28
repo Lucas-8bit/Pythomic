@@ -172,7 +172,7 @@ cd Pythomic
 Crie um ambiente virtual:
 
 ```bat
-py -m venv .venv
+python3 -m venv .venv
 ```
 
 Ative-o:
@@ -184,18 +184,18 @@ Ative-o:
 Atualize o `pip` e instale as dependências do projeto:
 
 ```bat
-py -m pip install --upgrade pip
-py -m pip install -r requirements.txt
+python3 -m pip install --upgrade pip
+python3 -m pip install -r requirements.txt
 
 # correção do python3.14:
-python -m pip install --upgrade pip
-python -m pip install --upgrade Flask Werkzeug
+python3 -m pip install --upgrade pip
+python3 -m pip install --upgrade Flask Werkzeug
 ```
 
 Inicie a aplicação:
 
 ```bat
-py run.py
+python3 run.py
 ```
 
 Abra o navegador em:
@@ -256,21 +256,21 @@ distribuições acima:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+python3 -m pip install --upgrade pip
+python3 -m pip install -r requirements.txt
 ```
 
 Inicie a aplicação:
 
 ```bash
-python run.py
+python3 run.py
 ```
 
 Caso ocorra algum erro no Flask por causa de uma versão muito nova do Python
 (por exemplo, 3.14):
 
 ```bash
-python -m pip install --upgrade Flask
+python3 -m pip install --upgrade Flask
 ```
 
 Acesse **http://localhost:5000** no navegador. Para parar o servidor, pressione
@@ -360,7 +360,7 @@ Exemplo (Linux/macOS):
 
 ```bash
 export PYTHOMIC_DEBUG=1
-python run.py
+python3 run.py
 ```
 
 Com SMTP real:
@@ -370,7 +370,7 @@ export SMTP_HOST=smtp.gmail.com
 export SMTP_PORT=587
 export SMTP_USER=voce@gmail.com
 export SMTP_PASS=sua_senha_de_app
-python run.py
+python3 run.py
 ```
 
 ---
@@ -439,17 +439,17 @@ de código se exposto em produção).
 
 ### `python` ou `python3` não encontrado
 Instale Python seguindo as instruções da sua distribuição. No Windows, tente
-`py --version`.
+`python3 --version`.
 
 ### `No module named ...`
 Confirme que o ambiente virtual está ativado e instale as dependências
 novamente:
 
 ```bash
-python -m pip install -r requirements.txt
+python3 -m pip install -r requirements.txt
 ```
 
-No Windows CMD, use `py -m pip install -r requirements.txt` se esse for o
+No Windows CMD, use `python3 -m pip install -r requirements.txt` se esse for o
 comando Python disponível.
 
 ### `externally-managed-environment` no Linux
