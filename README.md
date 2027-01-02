@@ -72,7 +72,6 @@ pythomic/                      # raiz do projeto
 ├── run.py                     # ponto de entrada: python run.py
 ├── requirements.txt
 ├── README.md
-├── iniciar.sh                 # setup completo em 1 comando (venv + deps + .env + run)
 ├── .env.example               # modelo de configuração SMTP (copie para .env)
 └── pythomic/                  # pacote Python
     ├── __init__.py
